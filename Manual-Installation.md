@@ -1,4 +1,4 @@
-## 1. Install Temporalfix
+## 1. Install vs_temporalfix
 
 Download and put the entire `vs_temporalfix` folder into your vapoursynth scripts folder, or your python site-packages folder.
 
