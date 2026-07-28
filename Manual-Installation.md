@@ -8,7 +8,7 @@ You can also use pip for this and only do manual dependency installation: `pip i
 
 ## 2. Install Dependencies
 
-### Temporalfix AI Model
+### TemporalFix AI Model
 
 * __TensorRT Backend:__
   * [vs-mlrt with TensorRT](https://github.com/AmusementClub/vs-mlrt)
@@ -22,23 +22,14 @@ You can also use pip for this and only do manual dependency installation: `pip i
 
 <br />
 
-### Temporalfix Classic
+### TemporalFix Classic
 
-* __Required:__
-  * [vszip](https://github.com/dnjulek/vapoursynth-zip)
-  * [akarin](https://github.com/Jaded-Encoding-Thaumaturgy/akarin-vapoursynth-plugin)
-  * [mvtools](https://github.com/dubhatervapoursynth/vapoursynth-mvtools) *(release v24 or newer)*
-  * [zsmooth](https://github.com/adworacz/zsmooth) *(release v0.14 or newer)*
-  * [fillborders](https://github.com/dubhatervapoursynth/vapoursynth-fillborders)
-  * [edgemasks](https://github.com/HolyWu/VapourSynth-EdgeMasks)
-
-* __Optional:__
-  * [mvtools-sf](https://github.com/IFeelBloated/vapoursynth-mvtools-sf) *(only needed for tr > 6)*
-  * [fftw3.3](http://www.fftw.org/download.html) *(only needed for tr > 6)*  
-      __Windows__: download and put `.dll` files in plugin folder next to mvtools-sf  
-      __Linux__: via package manager e.g. `apt install libfftw3-dev` or compile from source
+* [vszip](https://github.com/dnjulek/vapoursynth-zip)
+* [akarin](https://github.com/Jaded-Encoding-Thaumaturgy/akarin-vapoursynth-plugin)
+* [zsmooth](https://github.com/adworacz/zsmooth) *(v0.14 or newer)*
+* [edgemasks](https://github.com/HolyWu/VapourSynth-EdgeMasks)
+* [mvutensils](https://github.com/myrsloik/mvutensils) *(v5 or newer)*
 
 > [!TIP]
-> * If you only intend to use Temporalfix Classic, you don't need to install the dependencies for the Temporalfix AI Model, and vice versa.
-> * The plugin [mvtools-sf](https://github.com/IFeelBloated/vapoursynth-mvtools-sf) release r9 and the r10 pre-release are both supported.
+> * If you only intend to use TemporalFix Classic, you don't need to install the dependencies for the TemporalFix AI Model, and vice versa.
 > * The plugin [zsmooth](https://github.com/adworacz/zsmooth) requires a CPU with AVX2 support (roughly post 2014). If your CPU does not have support, remove zsmooth and replace it with the slightly slower fallbacks [temporalmedian](https://github.com/dubhater/vapoursynth-temporalmedian), [ctmf](https://github.com/HomeOfVapourSynthEvolution/VapourSynth-CTMF), and [rgvs](https://github.com/vapoursynth/vs-removegrain). This is not needed when installing zsmooth with pip.
