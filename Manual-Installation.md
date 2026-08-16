@@ -18,6 +18,7 @@ You can also use pip for this and only do manual dependency installation: `pip i
   * `pip install numpy`  
 * __DirectML Backend:__
   * [vs-mlrt with DirectML (ort)](https://github.com/AmusementClub/vs-mlrt)
+  * `pip install onnx`
 
 > [!TIP]
 > If you only intend to use the TensorRT backend, you don't need to install the dependencies for the CUDA/CPU or DirectML backend, and vice versa.
