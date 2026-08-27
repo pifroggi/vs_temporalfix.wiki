@@ -11,13 +11,13 @@ You can also use pip for this and only do manual dependency installation: `pip i
 ### TemporalFix AI Model
 
 * __TensorRT Backend:__
-  * [vstrt](https://github.com/AmusementClub/vs-mlrt)
+  * [vs-mlrt with vstrt](https://github.com/AmusementClub/vs-mlrt)
   * `pip install numpy onnx cuda-python`
 * __CUDA/CPU Backend:__
   * [PyTorch with CUDA](https://pytorch.org/get-started/locally/)
   * `pip install numpy`  
 * __DirectML Backend:__
-  * [vsort](https://github.com/AmusementClub/vs-mlrt)
+  * [vs-mlrt with vsort](https://github.com/AmusementClub/vs-mlrt)
   * `pip install onnx`
 
 > [!TIP]
