@@ -13,12 +13,12 @@ You can also use pip for this and only do manual dependency installation: `pip i
 * __TensorRT Backend:__
   * [vs-mlrt with vstrt](https://github.com/AmusementClub/vs-mlrt)
   * `pip install numpy onnx`
-* __CUDA/CPU Backend:__
-  * [PyTorch with CUDA](https://pytorch.org/get-started/locally/)
-  * `pip install numpy`  
 * __DirectML Backend:__
   * [vs-mlrt with vsort](https://github.com/AmusementClub/vs-mlrt)
   * `pip install onnx`
+* __CUDA/CPU Backend:__
+  * [PyTorch with CUDA](https://pytorch.org/get-started/locally/)
+  * `pip install numpy`  
 
 > [!TIP]
 > You only need to install the backends you intend to use. Check the backend parameter docs and benchmarks for more information.
